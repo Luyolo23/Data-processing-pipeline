@@ -1,0 +1,7 @@
+order_id,product,quantity,price,country
+1,Laptop,2,6000,South Africa
+2,Mouse,4,150,Kenya
+3,Laptop,7,6000,Ghana
+4,Keyboard,3,300,South Africa
+5,Monitor,1,11000,
+6,Mouse,-2,150,South Africa
